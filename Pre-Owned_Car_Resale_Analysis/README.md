@@ -1,6 +1,6 @@
 # Pre-Owned Car Resale Market Analysis (India, 2021) — Power BI Dashboard
 
-![Dashboard Preview](dashboard_preview.png)
+![Dashboard Preview](dashboard_preview.PNG)
 
 ## Project Overview
 An end-to-end exploratory data analysis and interactive business intelligence dashboard built in **Microsoft Power BI** using a **Power Query–driven modeling approach**. The report analyzes **3,364 pre-owned car listings** across **8 major Indian metro cities** (2021 dataset) to uncover pricing trends, brand positioning, depreciation by vehicle age and mileage, and ownership patterns.
