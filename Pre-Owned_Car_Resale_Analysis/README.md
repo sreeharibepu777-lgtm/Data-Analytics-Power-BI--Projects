@@ -47,5 +47,5 @@ Instead of relying on complex DAX measures, all business logic, flags, and segme
 ```text
 ├── Pre-Owned Car Resale in India-2021.csv   # Raw dataset
 ├── Car_Resale_Market_Analysis.pbix          # Power BI Desktop report file
-├── dashboard_preview.png                    # Dashboard screenshot
+├── dashboard_preview.PNG                    # Dashboard screenshot
 └── README.md                                # Project documentation
