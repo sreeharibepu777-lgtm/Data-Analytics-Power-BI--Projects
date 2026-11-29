@@ -10,7 +10,7 @@ An end-to-end exploratory data analysis and interactive Power BI dashboard exami
 
 ## 📊 Dashboard Preview
 
-![IPL 2022 Auction & Squad Spend Analysis Dashboard](dashboard_preview.png)
+![IPL 2022 Auction & Squad Spend Analysis Dashboard](IPL_2022_Auction_Analysis_Dashboard.png)
 
 > *Note: Replace `dashboard_preview.png` with the exported screenshot of your Power BI report canvas when uploading to GitHub.*
 
