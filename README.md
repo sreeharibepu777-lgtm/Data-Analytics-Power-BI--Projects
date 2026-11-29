@@ -36,7 +36,7 @@ Welcome to my **Power BI Analytics Portfolio**. This repository showcases end-to
 An end-to-end HR analytics solution analyzing **14,999 employee records** to uncover key drivers of turnover, workload imbalances, and mid-tenure retention risks.
 
 * **Dashboard Preview:**
-  ![HR Employee Attrition & Retention Dashboard](./HR_Attrition_Analysis/assets/HR_Attrition_Dashboard.png)
+  ![HR Employee Attrition & Retention Dashboard](./HR_Attrition_Analysis/HR_Attrition_Dashboard.png)
 
 * **Key Analytical Highlights:**
   * **Overall Attrition Rate:** **23.81%** (3,571 leavers vs. 11,428 retained employees) with an average satisfaction score of **0.61**.
@@ -53,7 +53,7 @@ An end-to-end HR analytics solution analyzing **14,999 employee records** to unc
 An interactive sports analytics dashboard examining player acquisitions, franchise purse allocation, role scarcity, and bidding premiums across **632 unique players** in the **Tata IPL 2022 Mega Auction**.
 
 * **Dashboard Preview:**
-  ![IPL 2022 Auction & Squad Spend Analysis](./IPL_2022_Auction_Analysis/assets/dashboard_preview.png)
+  ![IPL 2022 Auction & Squad Spend Analysis](./IPL_2022_Auction_Analysis/IPL_2022_Auction_Analysis_Dashboard.png)
 
 * **Key Analytical Highlights:**
   * **Auction Conversion:** Out of **632** players, **237** were acquired/retained across 10 franchises for a total spend of **₹875.90 Cr** (avg. **₹3.70 Cr/player**), while **395** went unsold (**62.50%** unsold rate).
