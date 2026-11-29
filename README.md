@@ -1,4 +1,4 @@
-# 📊 Power BI Business Intelligence & Data Analytics Portfolio
+# 📊 Power BI Data Analytics & Business Intelligence Portfolio
 
 Welcome to my **Power BI Analytics Portfolio**. This repository showcases end-to-end Business Intelligence solutions—spanning raw data cleaning, ETL pipelines in **Power Query (M)**, relational data modeling, **DAX** metric engineering, and executive-ready interactive dashboard design across **Human Resources**, **Sports Analytics**, and **Automotive Retail**.
 
