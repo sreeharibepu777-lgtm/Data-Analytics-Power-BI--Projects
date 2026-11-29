@@ -1,5 +1,6 @@
 # Pre-Owned Car Resale Market Analysis (India, 2021) — Power BI Dashboard
 
+## Dashboard Preview
 ![Dashboard Preview](dashboard_preview.PNG)
 
 ## Project Overview
