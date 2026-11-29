@@ -3,6 +3,10 @@
 An end-to-end HR analytics project built in **Power BI** using `HR_comma_sep (1).csv` to examine employee turnover patterns, identify high-risk segments, and support data-driven retention strategies.
 
 ---
+## Dashboard Preview
+
+![HR Employee Attrition & Retention Dashboard](HR_Attrition_Dashboard.png)
+
 
 ## Executive Summary
 
@@ -83,7 +87,7 @@ Avg Monthly Hours = AVERAGE('HR_comma_sep'[average_montly_hours])
 ├── dashboard/
 │   └── HR_Attrition_Dashboard.pbix   # Interactive Power BI report file
 ├── assets/
-│   └── dashboard_preview.png         # Screenshot of the Power BI dashboard
+│   └── HR_Attrition_Dashboard.png       # Screenshot of the Power BI dashboard
 └── README.md                         # Project documentation, insights & setup guide
 ```
 
