@@ -8,27 +8,28 @@ Welcome to my **Power BI Analytics Portfolio**. This repository showcases end-to
 
 ---
 
-## 📁 Repository Structure
-
-```text
-├── HR_Attrition_Analysis/              # Employee turnover, workload & retention analytics
+├── HR_Attrition_Analysis/                  # Employee turnover, workload & retention analytics
 │   ├── data/
+│   │   └── HR_comma_sep (1).csv            # Raw HR employee dataset (14,999 records)
 │   ├── dashboard/
+│   │   └── HR_Attrition_Dashboard.pbix     # Interactive Power BI report file
 │   ├── assets/
-│   └── README.md
-├── IPL_2022_Auction_Analysis/          # Tata IPL 2022 Mega Auction spend & squad strategy
+│   │   └── HR_Attrition_Dashboard.png      # Screenshot of the Power BI dashboard
+│   └── README.md                           # Project documentation, insights & setup guide
+├── IPL_2022_Auction_Analysis/              # Tata IPL 2022 Mega Auction spend & squad strategy
 │   ├── data/
+│   │   └── ipl_2022_dataset.csv            # Raw IPL 2022 auction dataset
 │   ├── dashboard/
+│   │   └── IPL_2022_Auction_Analysis.pbix  # Power BI Desktop report file
 │   ├── assets/
-│   └── README.md
-├── Pre-Owned_Car_Resale_Analysis/      # Indian used car market pricing & depreciation analysis
+│   │   └── dashboard_preview.png           # High-resolution dashboard export
+│   └── README.md                           # Project documentation
+├── Pre-Owned_Car_Resale_Analysis/          # Indian used car market pricing & depreciation analysis
 │   ├── Pre-Owned Car Resale in India-2021.csv
 │   ├── Car_Resale_Market_Analysis.pbix
 │   ├── dashboard_preview.PNG
 │   └── README.md
-└── README.md                           # Main portfolio documentation (You are here)
-```
-
+└── README.md                               # Main portfolio documentation (You are here)
 ---
 
 ## 🚀 Featured Projects
